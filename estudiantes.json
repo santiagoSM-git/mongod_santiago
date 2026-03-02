@@ -1,0 +1,61 @@
+[
+    {
+        "nombre":"jesusito el pro",
+        "documento": "123456789",
+        "correo":"jesusito@pro.com",
+        "edad": 20,
+        "direccion":{
+            "calle":"calle 23#64-25",
+            "numero": 123,
+            "ciudad": "memellin",
+            "pais": "colombia"
+        },
+        "codigo":"2345",
+        "cursos":["programacion","analisis de datos", "diseño grafico"]
+
+    },
+
+{
+    "nombre":"maria la pro",
+    "documento": "987654321",
+    "correo":"maria@pro.com",
+    "edad": 25,
+    "direccion":{
+        "calle":"calle 45#12-34",
+        "numero": 456,
+        "ciudad": "bogota",
+        "pais": "colombia"
+    },
+    "codigo":"5678",
+    "cursos":["analisis de datos", "diseño grafico"]
+
+},
+{
+    "nombre":"pedro el pro",
+    "documento": "456789123",
+    "correo":"pedro@pro.com",
+    "edad": 30,
+    "direccion":{
+        "calle":"calle 78#90-12",
+        "numero": 789,
+        "ciudad": "medellin",
+        "pais": "colombia"
+    },
+    "codigo":"8901",
+    "curso":"bases de datos"
+
+},
+{
+  "nombre":"ana la pro",
+  "documento": "321654987",
+  "edad": 28,
+  "direccion":{
+      "calle":"calle 56#78-90",
+      "numero": 321,
+      "ciudad": "cali",
+      "pais": "colombia"
+  },
+  "codigo":"9012",
+  "cursos":["diseño grafico","programacion"]
+}
+]

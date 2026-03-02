@@ -1,0 +1,31 @@
+[
+    {
+        "nombre": "Curso de JavaScript",
+        "categoria": "Programación",
+        "nivel": "Intermedio",
+        "precio": 49.99,
+        "duracion": "4 semanas"
+        
+    },
+    {
+        "nombre": "Curso de Python para Principiantes",
+        "categoria": "base de datos",
+        "nivel": "Principiante",
+        "precio": 39.99,
+        "duracion": "6 semanas"
+    },
+    {
+        "nombre": "Curso de Diseño Gráfico con Photoshop",
+        "categoria": "Diseño Grafico",
+        "nivel": "Avanzado",
+        "precio": 59.99,
+        "duracion": "8 semanas"
+    },
+    {
+        "nombre": "Curso de Marketing Digital",
+        "categoria": "analisis de datos",
+        "nivel": "Intermedio",
+        "precio": 29.99,
+        "duracion": "5 semanas"
+    }
+]

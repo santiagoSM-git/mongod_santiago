@@ -1,0 +1,8 @@
+[
+    {"nombre":"ana la pro",
+     "calificacion": 85},
+
+    {"nombre":"pedro el pro", "calificacion": 90},
+    {"nombre":"maria la pro", "calificacion": 95},
+    {"nombre":"jesusito el pro", "calificacion": 80}
+]
